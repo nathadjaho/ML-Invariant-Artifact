@@ -1,0 +1,157 @@
+component,round,seed,accuracy
+embeddings (tok+pos),0,0,1.0
+embeddings (tok+pos),1,0,0.975
+embeddings (tok+pos),2,0,0.975
+embeddings (tok+pos),3,0,0.875
+embeddings (tok+pos),4,0,0.775
+embeddings (tok+pos),5,0,0.725
+embeddings (tok+pos),6,0,0.55
+embeddings (tok+pos),7,0,0.475
+embeddings (tok+pos),8,0,0.425
+embeddings (tok+pos),9,0,0.325
+embeddings (tok+pos),10,0,0.275
+embeddings (tok+pos),11,0,0.15
+embeddings (tok+pos),12,0,0.175
+embeddings (tok+pos),0,1,1.0
+embeddings (tok+pos),1,1,1.0
+embeddings (tok+pos),2,1,0.9
+embeddings (tok+pos),3,1,0.825
+embeddings (tok+pos),4,1,0.8
+embeddings (tok+pos),5,1,0.725
+embeddings (tok+pos),6,1,0.575
+embeddings (tok+pos),7,1,0.375
+embeddings (tok+pos),8,1,0.275
+embeddings (tok+pos),9,1,0.125
+embeddings (tok+pos),10,1,0.125
+embeddings (tok+pos),11,1,0.15
+embeddings (tok+pos),12,1,0.075
+embeddings (tok+pos),0,2,1.0
+embeddings (tok+pos),1,2,0.95
+embeddings (tok+pos),2,2,0.875
+embeddings (tok+pos),3,2,0.775
+embeddings (tok+pos),4,2,0.775
+embeddings (tok+pos),5,2,0.675
+embeddings (tok+pos),6,2,0.5
+embeddings (tok+pos),7,2,0.5
+embeddings (tok+pos),8,2,0.35
+embeddings (tok+pos),9,2,0.325
+embeddings (tok+pos),10,2,0.175
+embeddings (tok+pos),11,2,0.075
+embeddings (tok+pos),12,2,0.075
+attention (all blocks),0,0,1.0
+attention (all blocks),1,0,0.975
+attention (all blocks),2,0,1.0
+attention (all blocks),3,0,0.95
+attention (all blocks),4,0,0.95
+attention (all blocks),5,0,0.85
+attention (all blocks),6,0,0.675
+attention (all blocks),7,0,0.55
+attention (all blocks),8,0,0.5
+attention (all blocks),9,0,0.45
+attention (all blocks),10,0,0.45
+attention (all blocks),11,0,0.3
+attention (all blocks),12,0,0.35
+attention (all blocks),0,1,1.0
+attention (all blocks),1,1,1.0
+attention (all blocks),2,1,0.975
+attention (all blocks),3,1,0.95
+attention (all blocks),4,1,0.925
+attention (all blocks),5,1,0.825
+attention (all blocks),6,1,0.825
+attention (all blocks),7,1,0.575
+attention (all blocks),8,1,0.475
+attention (all blocks),9,1,0.475
+attention (all blocks),10,1,0.275
+attention (all blocks),11,1,0.25
+attention (all blocks),12,1,0.125
+attention (all blocks),0,2,1.0
+attention (all blocks),1,2,1.0
+attention (all blocks),2,2,1.0
+attention (all blocks),3,2,0.95
+attention (all blocks),4,2,0.95
+attention (all blocks),5,2,0.925
+attention (all blocks),6,2,0.925
+attention (all blocks),7,2,0.75
+attention (all blocks),8,2,0.625
+attention (all blocks),9,2,0.525
+attention (all blocks),10,2,0.5
+attention (all blocks),11,2,0.575
+attention (all blocks),12,2,0.375
+mlp (all blocks),0,0,1.0
+mlp (all blocks),1,0,1.0
+mlp (all blocks),2,0,1.0
+mlp (all blocks),3,0,0.95
+mlp (all blocks),4,0,0.95
+mlp (all blocks),5,0,0.95
+mlp (all blocks),6,0,0.95
+mlp (all blocks),7,0,0.975
+mlp (all blocks),8,0,0.95
+mlp (all blocks),9,0,0.9
+mlp (all blocks),10,0,0.875
+mlp (all blocks),11,0,0.75
+mlp (all blocks),12,0,0.7
+mlp (all blocks),0,1,1.0
+mlp (all blocks),1,1,1.0
+mlp (all blocks),2,1,1.0
+mlp (all blocks),3,1,1.0
+mlp (all blocks),4,1,0.975
+mlp (all blocks),5,1,0.975
+mlp (all blocks),6,1,0.975
+mlp (all blocks),7,1,0.975
+mlp (all blocks),8,1,0.975
+mlp (all blocks),9,1,0.925
+mlp (all blocks),10,1,0.975
+mlp (all blocks),11,1,0.85
+mlp (all blocks),12,1,0.675
+mlp (all blocks),0,2,1.0
+mlp (all blocks),1,2,1.0
+mlp (all blocks),2,2,1.0
+mlp (all blocks),3,2,0.975
+mlp (all blocks),4,2,0.95
+mlp (all blocks),5,2,0.95
+mlp (all blocks),6,2,0.9
+mlp (all blocks),7,2,0.925
+mlp (all blocks),8,2,0.825
+mlp (all blocks),9,2,0.75
+mlp (all blocks),10,2,0.625
+mlp (all blocks),11,2,0.625
+mlp (all blocks),12,2,0.5
+output head,0,0,1.0
+output head,1,0,1.0
+output head,2,0,1.0
+output head,3,0,1.0
+output head,4,0,1.0
+output head,5,0,1.0
+output head,6,0,1.0
+output head,7,0,1.0
+output head,8,0,1.0
+output head,9,0,1.0
+output head,10,0,1.0
+output head,11,0,1.0
+output head,12,0,1.0
+output head,0,1,1.0
+output head,1,1,1.0
+output head,2,1,1.0
+output head,3,1,1.0
+output head,4,1,1.0
+output head,5,1,1.0
+output head,6,1,1.0
+output head,7,1,1.0
+output head,8,1,1.0
+output head,9,1,1.0
+output head,10,1,1.0
+output head,11,1,1.0
+output head,12,1,1.0
+output head,0,2,1.0
+output head,1,2,1.0
+output head,2,2,1.0
+output head,3,2,1.0
+output head,4,2,1.0
+output head,5,2,1.0
+output head,6,2,1.0
+output head,7,2,1.0
+output head,8,2,1.0
+output head,9,2,1.0
+output head,10,2,1.0
+output head,11,2,1.0
+output head,12,2,1.0
